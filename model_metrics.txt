@@ -1,0 +1,7 @@
+Hybrid DeepAR + XGBoost Model Results
+==================================================
+MAE: 0.000
+RMSE: 0.000
+R² Score: 1.000
+
+DeepAR Training: Failed (used fallback)
